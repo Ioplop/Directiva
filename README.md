@@ -211,9 +211,9 @@ Directiva/
 | Parser y ejecución DIL con depuración paso a paso | ✅ Funcional |
 | Editor de código integrado | ✅ Funcional |
 | Menú principal, niveles y configuración (pantalla completa, resoluciones, etc.) | ✅ Funcional |
-| Compilador DScript → DIL | 🔄 En desarrollo |
-| Simulación (Unidades, Nexo, recursos) | 🔄 Primer mockup visual |
-| Niveles jugables y publicación en itch.io | ⏳ Planificado |
+| Compilador DScript → DIL | ✅ Funcional |
+| Simulación (Unidades, Nexo, recursos) | ✅ Funcional |
+| Niveles jugables y publicación en itch.io | ✅ Funcional |
 
 ---
 
