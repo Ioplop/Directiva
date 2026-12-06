@@ -1,3 +1,10 @@
+
 subst U: "C:\Your\Folder"	Create the virtual drive
 subst U: /d	Remove the virtual drive
 subst	List all currently mapped virtual drives
+
+
+
+
+
+subst U: "C:\UnityMain\Directiva\Directiva\Fase 2\Evidencias Proyecto\Evidencia de sistema Aplicacion Base de datos"
